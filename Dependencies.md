@@ -4,4 +4,4 @@ Depending on the type of installation you choose it will be necessary to execute
 Make sure all dependencies have been installed before moving on:
 
 * [Visual Studio](https://www.visualstudio.com/pt-br/downloads/) => 2017
-* [SQL SERVER](https://www.microsoft.com/pt-br/download/details.aspx?id=42299) => 2017
+* [SQL SERVER](https://www.microsoft.com/pt-br/download/details.aspx?id=42299) => 2014
